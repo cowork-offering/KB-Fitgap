@@ -5,18 +5,24 @@
    those aliases; nothing hardcodes a colour that should travel with a register.
    ========================================================================== */
 
-/* ---- page ground: keep overscroll on the register, not on white ---------- */
-html { background: #0d0d13; }
+/* ---- integration: one document, one chrome -------------------------------
+   body.x2 is set once part two is woven in. The app's own chip nav, curtain
+   and backdrop retire; the unified ones (built by experimental.js on <body>)
+   cover chapters 01-17. Everything else in the app is untouched. */
+body.x2 #root > .backdrop { display: none; }
+body.x2 #root nav[aria-label="Chapters"] { display: none !important; }
 
-/* ---- hero ----------------------------------------------------------------- */
-.hero-sec { position: relative; isolation: isolate; }
-.hero-dusk { position: absolute; inset: 0; z-index: -1; }
-.hero-head { align-self: center; max-width: 1200px; width: 100%; margin-inline: auto; }
-.hero-sec .lede { color: var(--ink); }
-
-/* generic head width cap so long sections read as one column of intent */
-.sec-head { max-width: 1600px; width: 100%; margin-inline: auto; }
-.sec-body, .sec-foot { max-width: 1600px; width: 100%; margin-inline: auto; }
+/* part two sections cap their own measure; the app already caps its own */
+section[data-nav-no="10"] .sec-head, section[data-nav-no="10"] .sec-body, section[data-nav-no="10"] .sec-foot,
+section[data-nav-no="11"] .sec-head, section[data-nav-no="11"] .sec-body, section[data-nav-no="11"] .sec-foot,
+section[data-nav-no="12"] .sec-head, section[data-nav-no="12"] .sec-body, section[data-nav-no="12"] .sec-foot,
+section[data-nav-no="13"] .sec-head, section[data-nav-no="13"] .sec-body, section[data-nav-no="13"] .sec-foot,
+section[data-nav-no="14"] .sec-head, section[data-nav-no="14"] .sec-body, section[data-nav-no="14"] .sec-foot,
+section[data-nav-no="15"] .sec-head, section[data-nav-no="15"] .sec-body, section[data-nav-no="15"] .sec-foot,
+section[data-nav-no="16"] .sec-head, section[data-nav-no="16"] .sec-body, section[data-nav-no="16"] .sec-foot,
+section[data-nav-no="17"] .sec-head, section[data-nav-no="17"] .sec-body, section[data-nav-no="17"] .sec-foot {
+  max-width: 1600px; width: 100%; margin-inline: auto;
+}
 
 /* card header row used across panes */
 .card-title-row {
@@ -54,7 +60,10 @@ html { background: #0d0d13; }
 .scope-tag[data-tone="accent"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
 .scope-repo { font-size: clamp(20px, 2vw, 30px); font-weight: var(--fw-bold); letter-spacing: -.01em; color: var(--ink); margin-top: clamp(12px, 1.8vh, 22px); }
 .scope-body { margin-top: clamp(10px, 1.4vh, 16px); font-size: clamp(14px, 1.05vw, 16.5px); line-height: 1.55; color: var(--ink-2); max-width: 62ch; }
-.scope-facts { margin-top: auto; padding-top: clamp(10px, 1.6vh, 18px); }
+.scope-facts { margin-top: auto; padding-top: clamp(8px, 1.2vh, 14px); }
+.scope-facts .fld { padding: 7px 0; }
+.scope-facts .fld:last-child { padding-bottom: 0; }
+.scope-repo { margin-top: clamp(10px, 1.4vh, 18px); }
 
 /* ============================================================ 02 brain */
 .brain-grid {
@@ -219,21 +228,17 @@ html { background: #0d0d13; }
 }
 .keep-t { font-weight: var(--fw-bold); color: var(--ink); }
 
-/* ---- chip arc: this document's own tonal journey ------------------------- */
-/* hero open → 01-06 dark → 07 light → 08 warm */
-.chip .chip-arc {
-  background: linear-gradient(90deg,
-    #0d0d13 0%, #17171f 12% 72%, #ededea 80% 87%, #f6f1ea 94% 100%);
-}
+/* the 17-row curtain can outgrow small viewports */
+.curtain-inner { max-height: 86vh; }
 
-/* ---- reveals: body/foot rise (the app did this inline; we do it in CSS) --- */
-.sec-body, .sec-foot {
+/* ---- reveals: body/foot rise, part two only (the app does its own inline) */
+section[data-x2-sec] .sec-body, section[data-x2-sec] .sec-foot {
   opacity: 0; transform: translateY(10px);
   transition: opacity .3s ease .16s, transform .34s var(--silk) .16s;
 }
-.sec-body.on, .sec-foot.on { opacity: 1; transform: none; }
+section[data-x2-sec] .sec-body.on, section[data-x2-sec] .sec-foot.on { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
-  .sec-body, .sec-foot { opacity: 1; transform: none; transition: none; }
+  section[data-x2-sec] .sec-body, section[data-x2-sec] .sec-foot { opacity: 1; transform: none; transition: none; }
 }
 
 /* ---- chip visibility: hidden until the cold open is behind the reader ---- */
