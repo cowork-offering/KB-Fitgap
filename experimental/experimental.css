@@ -1,5 +1,5 @@
 /* ============================================================================
-   experimental.css — layout layer for the Borrow supporting analysis page.
+   experimental.css — layout layer for part two of the fit/gap document. v2.
    design-system.css (the compiled house system from the main KB-Fitgap build)
    owns tokens, surfaces, cards, type, nav chrome. Everything here composes
    those aliases; nothing hardcodes a colour that should travel with a register.
