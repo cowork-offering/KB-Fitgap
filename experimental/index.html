@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A0A0B" />
+    <meta name="description" content="Borrow Programme supporting analysis: kb-lending-experimental read against the kb-lending-nCino delivery scope. Companion to the AI in Delivery fit/gap assessment." />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" type="font/woff2" href="../fonts/Graphik-Bold.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="../fonts/Graphik-Regular.woff2" crossorigin />
+    <title>Two repos, one build · Borrow supporting analysis</title>
+    <link rel="stylesheet" href="design-system.css" />
+    <link rel="stylesheet" href="experimental.css" />
+    <script defer src="experimental.js"></script>
+  </head>
+  <body>
+    <div class="backdrop" data-reg="open" aria-hidden="true"></div>
+
+    <!-- ============================================================ HERO -->
+    <header id="top" data-nav-no="00" data-nav-label="Overview" data-reg="open"
+            class="surf secgrid surf-open w-full scroll-mt-[52px] px-[var(--rail)] hero-sec">
+      <div class="dusk hero-dusk" aria-hidden="true"></div>
+      <div class="hero-head sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">Kiwibank · Borrow Programme</span>
+          <span class="eyebrow">Supporting analysis</span>
+        </div>
+        <h1 class="lede mt-[.26em]">
+          <span class="wordmask" style="margin-right:.22em"><span style="transition-delay:0ms">Two</span></span><span class="wordmask" style="margin-right:.22em"><span style="transition-delay:110ms">repos,</span></span><br />
+          <span class="wordmask" style="margin-right:.22em"><span style="transition-delay:220ms">one</span></span><span class="wordmask"><span style="transition-delay:330ms">build<span style="color:var(--accent)">.</span></span></span>
+        </h1>
+        <div class="mt-[clamp(20px,3vh,36px)]"><div class="drawx h-px w-full" style="background:var(--line)"></div></div>
+        <p class="rise mt-[clamp(16px,2.2vh,26px)] max-w-[56ch] text-[clamp(17px,1.45vw,23px)] leading-[1.4]" style="color:var(--ink-2);letter-spacing:var(--ls-snug)">
+          kb-lending-nCino is where we deliver. kb-lending-experimental is how the programme thinks.
+          This document reads the second to sharpen what we build in the first.</p>
+        <p class="rise mt-[clamp(18px,2.8vh,34px)] max-w-[46ch] leading-[1.24]" style="font-size:var(--d3);font-weight:var(--fw-light);letter-spacing:var(--ls-snug)">
+          <span style="color:var(--ink)"><span data-count-sel="#deliver .p1-card">Seven</span> deliverables land in the nCino repo.</span>
+          <span style="color:var(--accent-lav)">The experimental repo tells us how to aim them.</span></p>
+        <div class="rise mt-[clamp(68px,13vh,164px)] flex flex-wrap items-center justify-between gap-x-10 gap-y-5 border-t pt-5" style="border-color:var(--line-soft)">
+          <span class="worigin">grounded → kb-lending-experimental @ 85e64456 · read 6 Aug 2026 · cross-checked → kb-lending-nCino evidence @ 55fc20fd</span>
+          <span class="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <a href="../" class="eyebrow flex items-center gap-2 hover:text-[var(--ink)]">Main assessment <span aria-hidden="true">↗</span></a>
+            <a href="#scope" class="eyebrow flex items-center gap-2 hover:text-[var(--ink)]">Open the analysis <span aria-hidden="true">↓</span></a>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============================================================ 01 SCOPE -->
+    <section id="scope" data-nav-no="01" data-nav-label="Delivery scope" data-reg="dark"
+             class="surf secgrid surf-1 w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">01</span>
+          <span class="eyebrow">Delivery scope</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">We</span></span> <span class="sec-w"><span style="--dly:80ms">build</span></span> <span class="sec-w"><span style="--dly:160ms">in</span></span> <span class="sec-w"><span style="--dly:240ms">nCino.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          One framing carries this whole engagement: the nCino repository is Phase 1 delivery, the experimental repository is reference and the Phase 2 roadmap. Everything else in this document hangs off that line.</p>
+      </div>
+      <div class="sec-body">
+        <div class="scope-cols">
+          <div class="card card-lg scope-card scope-primary p-4 sm:p-5">
+            <div class="scope-tag" data-tone="accent">Primary delivery · Phase 1</div>
+            <div class="scope-repo mono">kb-lending-nCino</div>
+            <p class="scope-body">This is where Accenture AI in Delivery operates and where the LMAO squads build.
+              Every Apex class, Flow, platform event, trigger, custom metadata record and E2E test lives here.
+              We configure the AI agents and skills that wrap this repo and assist the people working in it daily.</p>
+            <div class="scope-facts">
+              <div class="fld"><div class="eyebrow mb-2">Who works here</div><div class="text-[14.5px] leading-[1.5]" style="color:var(--ink)">LMAO 1 · LMAO 2 · LMAO 3, the nCino platform squads</div></div>
+              <div class="fld"><div class="eyebrow mb-2">What we add</div><div class="text-[14.5px] leading-[1.5]" style="color:var(--ink)">CLAUDE.md grounding, five skills, three agents, one cross-repo schema fix</div></div>
+              <div class="fld"><div class="eyebrow mb-2">Assessed in</div><div class="text-[14.5px] leading-[1.5]" style="color:var(--ink)">The main fit/gap document · nineteen capabilities @ 55fc20fd</div></div>
+            </div>
+          </div>
+          <div class="card card-lg scope-card p-4 sm:p-5">
+            <div class="scope-tag">Reference + Phase 2 roadmap</div>
+            <div class="scope-repo mono">kb-lending-experimental</div>
+            <p class="scope-body">The programme's brain: specs, gap registers, domain knowledge and the target-state
+              AI architecture. Its specs tell us what the nCino code should do; its domain docs give agents context.
+              Its own agents and skills are aimed at programme-level users, BAs and architects, not nCino developers.
+              We draw on it for grounding. We do not deliver Phase 1 tooling here.</p>
+            <div class="scope-facts">
+              <div class="fld"><div class="eyebrow mb-2">Who works here</div><div class="text-[14.5px] leading-[1.5]" style="color:var(--ink)">Programme intelligence: BAs, architects, the Confluence sync pipeline</div></div>
+              <div class="fld"><div class="eyebrow mb-2">What we take</div><div class="text-[14.5px] leading-[1.5]" style="color:var(--ink)">Specs, processor docs, gap registers, the nCino knowledge base</div></div>
+              <div class="fld"><div class="eyebrow mb-2">When we build here</div><div class="text-[14.5px] leading-[1.5]" style="color:var(--ink)">Phase 2, FY27 and later · section 07</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sec-foot">
+        <p class="secnote">Context only, no agents: the nCino repo today carries the code but none of the AI tooling; the experimental repo carries the thinking but its tooling is aimed elsewhere. Phase 1 closes that gap where the delivery pressure actually sits.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================ 02 THE SECOND REPO -->
+    <section id="brain" data-nav-no="02" data-nav-label="The second repo" data-reg="dark"
+             class="surf secgrid surf-1 w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">02</span>
+          <span class="eyebrow">The second repo</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">Not</span></span> <span class="sec-w"><span style="--dly:80ms">code.</span></span> <span class="sec-w"><span style="--dly:160ms">The</span></span> <span class="sec-w"><span style="--dly:240ms">brain.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          Internally named the Borrow Product Intelligence Repository. A structured knowledge layer that defines what to build, why, and in what order, and is designed to one day orchestrate the agents that do the building.</p>
+      </div>
+      <div class="sec-body">
+        <div class="brain-grid">
+          <div class="brain-left">
+            <div class="stat-row">
+              <div class="card stat p-4"><div class="stat-n num">15,853</div><div class="stat-l">files tracked at HEAD</div></div>
+              <div class="card stat p-4"><div class="stat-n num">$52.5M</div><div class="stat-l">programme envelope · FY26 to FY28</div></div>
+              <div class="card stat p-4"><div class="stat-n num">19</div><div class="stat-l">drops across BL and HL</div></div>
+              <div class="card stat p-4"><div class="stat-n num">11</div><div class="stat-l">AI agents defined in .github/agents</div></div>
+              <div class="card stat p-4"><div class="stat-n num">57</div><div class="stat-l">open technical gaps, CES register alone</div></div>
+              <div class="card stat p-4"><div class="stat-n num">3</div><div class="stat-l">delivery streams · BL, HL, CC</div></div>
+            </div>
+            <div class="card mt-4 p-4 sm:p-5 brain-principles">
+              <div class="card-title-row"><span class="eyebrow">Six design principles, from the repo itself</span></div>
+              <ol class="princ">
+                <li>Product-first, not application-first</li>
+                <li>Shared core plus stream overlays</li>
+                <li>Human-readable and machine-readable in one source</li>
+                <li>Stable IDs and explicit relationships on every artifact</li>
+                <li>Regulation, risk and governance as first-class citizens</li>
+                <li>Canonical for durable intelligence; ADO tracks work, the repo tracks truth</li>
+              </ol>
+              <p class="secnote mt-3">Layer 0 on top of which the nCino implementation sits as Layer 1. The intelligence repo defines what the nCino repo should build; in target state it also generates the specs agents build from.</p>
+            </div>
+          </div>
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">What it contains</span><span class="prov" data-src="exp">experimental @ 85e64456</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="dirrow"><span class="mono">00-governance/</span><span>Programme non-negotiables, governance rules</span><span class="dirtag" data-k="ok">populated</span></div>
+              <div class="dirrow"><span class="mono">02-shared-core/</span><span>Architecture, domain model, products, programme facts</span><span class="dirtag" data-k="mid">mixed</span></div>
+              <div class="dirrow"><span class="mono">03-streams/</span><span>BL, HL and CC specifications, L1 strategic and L2 implementation</span><span class="dirtag" data-k="ok">populated</span></div>
+              <div class="dirrow"><span class="mono">04-programme-registers/</span><span>Decisions, gaps, variations, workarounds</span><span class="dirtag" data-k="gap">stubs + CES</span></div>
+              <div class="dirrow"><span class="mono">06-programme-definition-and-roadmap/</span><span>Objectives, strategy, feature and drop mapping</span><span class="dirtag" data-k="mid">partial</span></div>
+              <div class="dirrow"><span class="mono">09-delivery-model/</span><span>Delivery model, templates, estimation</span><span class="dirtag" data-k="mid">partial</span></div>
+              <div class="dirrow"><span class="mono">10-knowledge-base/</span><span>nCino docs, Apply and Collateral domain knowledge, FICO, memory</span><span class="dirtag" data-k="ok">rich</span></div>
+              <div class="dirrow"><span class="mono">11-demand-and-feedback/</span><span>Ingested Confluence corpus, about 15k source documents</span><span class="dirtag" data-k="ok">automated</span></div>
+              <div class="dirrow"><span class="mono">.github/agents/</span><span>11 agent definitions: gap-detector, confluence-sync, SF experts</span><span class="dirtag" data-k="mid">partially built</span></div>
+              <div class="dirrow"><span class="mono">.github/skills/</span><span>Confluence publisher and reader, diagram reader, discovery, docx</span><span class="dirtag" data-k="mid">partially built</span></div>
+              <div class="dirrow"><span class="mono">.orchestration/ + .schemas/</span><span>Control rules, frontmatter schemas, artifact templates</span><span class="dirtag" data-k="ok">built</span></div>
+              <div class="dirrow"><span class="mono">specs/</span><span>SpecKit output specifications</span><span class="dirtag" data-k="mid">partial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 03 PHASE 1 -->
+    <section id="deliver" data-nav-no="03" data-nav-label="What we deliver" data-reg="dark"
+             class="surf secgrid surf-2 w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">03</span>
+          <span class="eyebrow">Phase 1 · what Accenture delivers</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">Seven</span></span> <span class="sec-w"><span style="--dly:80ms">artefacts,</span></span> <span class="sec-w"><span style="--dly:160ms">one</span></span> <span class="sec-w"><span style="--dly:240ms">repo.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          Concrete deliverables configured against the actual code in kb-lending-nCino, each with a direct effect on LMAO squad velocity. The experimental repo feeds every one of them; none of them lands in it.</p>
+      </div>
+      <div class="sec-body">
+        <div class="deliver-grid">
+          <div class="deliver-cards panel-scroll pr-2">
+            <div class="card card-int p1-card p-4">
+              <div class="p1-top"><span class="p1-n num">1</span><span class="p1-t">CLAUDE.md and agent routing in the nCino repo</span></div>
+              <p class="p1-d">The Claude Code entry point plus routing rules scoped to the repo: the MasterFlow and Subflow convention, the nFORCE trigger framework, CMT deploy rules, what is off-limits (managed package objects, OOTB flows), test standards, and how to navigate the eight package directories. Without it every AI session starts cold; with it every session starts grounded.</p>
+              <div class="p1-chips"><span class="prov" data-src="x2">verified ×2 repos</span></div>
+            </div>
+            <div class="card card-int p1-card p-4">
+              <div class="p1-top"><span class="p1-n num">2</span><span class="p1-t">Impact analysis skill</span></div>
+              <p class="p1-d">Given "I need to change X": which MasterFlows reference the object, which Subflows they call, which Apex classes sit in the blast radius, which CMT records redeploy, which platform events fire downstream, and whether the PP Sync consumer in the Apply domain is affected. Grounded in 223 custom metadata records and 13 platform event objects, both confirmed in the nCino evidence base.</p>
+              <div class="p1-chips"><span class="prov" data-src="x2">223 CMT · 13 events · verified ×2</span><span class="prov" data-src="exp">116 MasterFlows → 137 Subflows · experimental count</span></div>
+            </div>
+            <div class="card card-int p1-card p-4">
+              <div class="p1-top"><span class="p1-n num">3</span><span class="p1-t">MasterFlows map skill</span></div>
+              <p class="p1-d">An accurate map of the flow architecture and its cross-domain coupling. The live example: MasterFlow_LoanOnUpdate orchestrates 12 Subflows spanning Credit Risk, Collateral, Pricing and DLA in one transaction, so a change to any one can silently break the others. This is the most dangerous area of the repo for AI-generated change and gets a dedicated guard skill.</p>
+              <div class="p1-chips"><span class="prov" data-src="fix">corrected · 12 subflows, four domains, per nCino evidence; the experimental doc said 9 across three</span></div>
+            </div>
+            <div class="card card-int p1-card p-4">
+              <div class="p1-top"><span class="p1-n num">4</span><span class="p1-t">Integration design skill</span></div>
+              <p class="p1-d">The full outbound layer: INT_OutboundSync.cls reading INT_SourcePlatformEvent__mdt (36 records) to decide which event fires; the PP Sync chain end to end, Flow → Apex → platform event → Kafka → the Apply domain PP Processor; the Account Sync inbound REST contract; and the Document Offload pattern. Without it, an agent breaks integration by changing payload shapes or firing events out of sequence.</p>
+              <div class="p1-chips"><span class="prov" data-src="x2">chain classes and events · verified ×2</span><span class="prov" data-src="exp">Kafka topic names · experimental</span></div>
+            </div>
+            <div class="card card-int p1-card p-4">
+              <div class="p1-top"><span class="p1-n num">5</span><span class="p1-t">nCino config best-practice skill</span></div>
+              <p class="p1-d">Kiwibank's own rules: the Flow versus Apex boundary as evidenced in the repo, how nFORCE.ATriggerHandler extensions work, the CMT whole-table redeploy risk, managed package guardrails (no direct edits to LLC_BI__ objects), nDESIGN and nFORCE screen patterns, DLA matrix CSV management. The "don't break prod" skill.</p>
+              <div class="p1-chips"><span class="prov" data-src="x2">verified ×2 repos</span></div>
+            </div>
+            <div class="card card-int p1-card p-4">
+              <div class="p1-top"><span class="p1-n num">6</span><span class="p1-t">Three delivery agents · Dev, unit-test, QA</span></div>
+              <p class="p1-d">A Salesforce CLI-aware Dev agent that scaffolds Apex, Flow XML and CMT metadata to the house pattern. A pre-PR gate agent that checks each diff for a missing test class, an untraced MasterFlow touch, or an unflagged whole-table CMT redeploy. A staging QA agent on the SObject MCP that validates org state after deploy: records exist, events fire, the PP Sync chain completes. It complements the existing C# SpecFlow E2E suite (13 features, confirmed).</p>
+              <div class="p1-chips"><span class="prov" data-src="x2">E2E suite · verified ×2</span></div>
+            </div>
+            <div class="card card-int p1-card p1-risk p-4">
+              <div class="p1-top"><span class="p1-n num">7</span><span class="p1-t">PP Sync schema contract fix · GAP-T-012</span></div>
+              <p class="p1-d">The experimental gap register flags that the Product_Package_Sync_Outbound__e payload is nCino-shaped, a Payload__c JSON blob, where the Apply domain PP Processor expects EDM-native format. The integration is live, so this is a live risk, not a future concern. We drive the coordination between the LMAO and Apply squads and document the agreed contract inside the integration skill.</p>
+              <div class="p1-chips"><span class="prov" data-src="exp">GAP-T-012 · experimental register</span><span class="prov" data-src="x2">event + classes · verified ×2</span></div>
+            </div>
+          </div>
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">How the experimental repo feeds Phase 1</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="feedrow"><span class="mono">BL-S2-009 · Account Sync AF spec</span><span>Auth boundary, transactional requirement, KAFL SF adapter pattern → integration skill</span></div>
+              <div class="feedrow"><span class="mono">BL-S2-015 · Book Loan to Core spec</span><span>What stages trigger PP Sync, what the consumer expects → integration skill</span></div>
+              <div class="feedrow"><span class="mono">10-knowledge-base/ncino/</span><span>OOTB versus custom, constraints, managed package rules → base grounding for every skill</span></div>
+              <div class="feedrow"><span class="mono">Apply processor docs</span><span>Kafka topics, consumer groups, retry patterns → integration skill</span></div>
+              <div class="feedrow"><span class="mono">CES gap register</span><span>GAP-T-012, GAP-T-046 · live risks addressed in Phase 1 config</span></div>
+              <div class="feedrow"><span class="mono">Programme registers</span><span>Known decisions and workarounds → best-practice skill</span></div>
+              <div class="hair-t mt-3 pt-3">
+                <div class="eyebrow mb-2">The clean boundary</div>
+                <div class="bndrow"><span>Agent and skill config for nCino developers</span><span class="bnd-p1">Phase 1 · we deliver</span></div>
+                <div class="bndrow"><span>Impact analysis on nCino changes</span><span class="bnd-p1">Phase 1 · skill</span></div>
+                <div class="bndrow"><span>PP Sync schema contract</span><span class="bnd-p1">Phase 1 · we coordinate</span></div>
+                <div class="bndrow"><span>MCP server, live nCino code read</span><span class="bnd-p2">Phase 2 foundation</span></div>
+                <div class="bndrow"><span>SpecKit feature → spec agent</span><span class="bnd-p2">Phase 2 · highest value</span></div>
+                <div class="bndrow"><span>Bedrock orchestrator and Elsa</span><span class="bnd-p2">Phase 2 target state</span></div>
+                <div class="bndrow"><span>Experimental repo agent enhancements</span><span class="bnd-p2">Phase 2 · reference only for now</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sec-foot">
+        <p class="secnote">The one-line pitch: Phase 1 gives every nCino developer an assistant that already knows Kiwibank's patterns, knows what breaks what, and won't touch the wrong things. Phase 2 connects that assistant to the intelligence layer ahead of the FY28 capacity cliff.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================ 04 CONNECTIONS -->
+    <section id="connect" data-nav-no="04" data-nav-label="How they connect" data-reg="dark"
+             class="surf secgrid surf-2 w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">04</span>
+          <span class="eyebrow">How the repos connect</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">Six</span></span> <span class="sec-w"><span style="--dly:80ms">seams,</span></span> <span class="sec-w"><span style="--dly:160ms">all</span></span> <span class="sec-w"><span style="--dly:240ms">evidenced.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          Not two independent repos: two layers of one programme. One defines and documents, the other implements, and these are the explicit connection points an agent has to respect.</p>
+      </div>
+      <div class="sec-body">
+        <div class="conn-grid panel-scroll pr-2">
+          <div class="card conn p-4">
+            <div class="conn-head"><span class="conn-n num">C1</span><span class="conn-t">Product Package Sync · the primary event bridge</span><span class="prov" data-src="x2">verified ×2</span></div>
+            <div class="conn-flow mono">Subflow_ProductPackageOutboundSync → INT_KB_ppSyncOutbound.cls → Product_Package_Sync_Outbound__e → Kafka → lending.ncino.product_package_sync.v1.local → PP Processor</div>
+            <p class="conn-d">nCino fires the platform event with a JSON payload of product package, loans, collateral and fees. Kafka Connect bridges it to the Apply domain, consumer group lending-product-proposition-processor, which publishes lending.product_proposition.v1.event downstream. GAP-T-012 sits on this seam: the payload is Payload__c-shaped, the consumer expects EDM-native. See deliverable 7.</p>
+          </div>
+          <div class="card conn p-4">
+            <div class="conn-head"><span class="conn-n num">C2</span><span class="conn-t">Account Sync · inbound REST to nCino</span><span class="prov" data-src="exp">experimental + spec</span></div>
+            <div class="conn-flow mono">Apply domain · Get Account Details → INT_AccountSyncRest.cls → INT_AccountSyncService → Account, LLC_BI__Loan__c mappers v1 + v2</div>
+            <p class="conn-d">The Apply domain calls into nCino over OAuth with a named credential. BL-S2-009 in the experimental repo is the authoritative spec for this endpoint: the KAFL SF adapter extension for AF loans, the auth boundary, and the all-or-nothing transactional rule. The dual v1 + v2 mapper coexistence is confirmed in the nCino evidence base and carries a deployment ordering risk.</p>
+          </div>
+          <div class="card conn p-4">
+            <div class="conn-head"><span class="conn-n num">C3</span><span class="conn-t">Document Offload · nCino to EDMS</span><span class="prov" data-src="x2">verified ×2</span></div>
+            <div class="conn-flow mono">MasterFlow_DocumentVersionOnCreate → INT_DocumentOffloadOutbound.cls → Document_Offloading__e → Kafka → lending.ncino.document_offload_notification.v1.local → Document Offload Processor</div>
+            <p class="conn-d">Documents uploaded in nCino are bridged to Docman and Docushare. The pattern is fire-and-forget: if the consumer is down, delivery is silently lost, which is why the QA agent validates the chain after deploy.</p>
+          </div>
+          <div class="card conn p-4">
+            <div class="conn-head"><span class="conn-n num">C4</span><span class="conn-t">Collateral · CES reads from nCino</span><span class="prov" data-src="exp">experimental</span></div>
+            <div class="conn-flow mono">CES Collateral Processor → nCino REST API → LLC_BI__Collateral__c · LLC_BI__Loan_Collateral2__c · LLC_BI__Collateral_Valuation__c</div>
+            <p class="conn-d">The arrow points the other way: the Collateral Eco-System fetches collateral and guarantee involvements from nCino, only at PolicyRecommendation or InitiateApplication stages. GAP-T-046 leaves the system-of-record question open; target state flips the arrow so CES masters collateral and nCino syncs from it. A major change both repos must plan for.</p>
+          </div>
+          <div class="card conn p-4">
+            <div class="conn-head"><span class="conn-n num">C5</span><span class="conn-t">Shared knowledge base · the documentation mirror</span><span class="prov" data-src="exp">experimental</span></div>
+            <div class="conn-flow mono">kb-lending-experimental/10-knowledge-base/ncino/ ⇄ mirrors → kb-lending-nCino flows, classes, objects</div>
+            <p class="conn-d">The original .github/docs/ncino/ directory was deleted from the nCino repo; its documentation now lives only in the experimental repo. Every unreflected code change accumulates drift, and agents grounding on the knowledge base inherit it. The MCP server in Phase 2 removes the problem; until then a manual sync protocol is required.</p>
+          </div>
+          <div class="card conn p-4">
+            <div class="conn-head"><span class="conn-n num">C6</span><span class="conn-t">Connected App identity · the auth seam</span><span class="prov" data-src="exp">experimental</span></div>
+            <div class="conn-flow mono">unpackaged/kb-integration/lending/connectedApps/KB_Lending_Product_Proposition_Processor.connectedApp-meta.xml</div>
+            <p class="conn-d">The Kafka consumer identity for the Apply domain's PP Processor is provisioned as a Connected App inside the nCino repo. Rotation, scope change or deprecation on the nCino side silently breaks the Apply domain's consumption. Neither repo's registers flag this operational dependency today; the best-practice skill will.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 05 TOPOLOGY -->
+    <section id="topology" data-nav-no="05" data-nav-label="Topology" data-reg="dark"
+             class="surf secgrid surf-3 w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">05</span>
+          <span class="eyebrow">Cross-repo topology</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">Four</span></span> <span class="sec-w"><span style="--dly:80ms">systems,</span></span> <span class="sec-w"><span style="--dly:160ms">one</span></span> <span class="sec-w"><span style="--dly:240ms">spine.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          The intelligence layer specifies, nCino implements, the Apply domain consumes over Kafka, and the Collateral domain reads back in. Ownership today against ownership at target state.</p>
+      </div>
+      <div class="sec-body">
+        <div class="topo-grid">
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">The spine</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="topo-node card-2 p-4">
+                <div class="topo-name mono">kb-lending-experimental</div>
+                <div class="topo-role">The brain · specs, registers, knowledge, agents</div>
+              </div>
+              <div class="topo-edge"><span class="topo-arrow" aria-hidden="true">↓</span><span class="topo-lbl">specifies and grounds</span></div>
+              <div class="topo-node card-2 p-4" data-hot="1">
+                <div class="topo-name mono">kb-lending-nCino</div>
+                <div class="topo-role">The build · Apex, Flows, platform events, CMT, E2E tests · Phase 1 delivery happens here</div>
+              </div>
+              <div class="topo-edge"><span class="topo-arrow" aria-hidden="true">↓</span><span class="topo-lbl">platform events over Kafka · REST inbound</span></div>
+              <div class="topo-node card-2 p-4">
+                <div class="topo-name mono">kb-sf-apply</div>
+                <div class="topo-role">Apply domain · PP Processor, Document Offload Processor, Account Processor</div>
+              </div>
+              <div class="topo-edge"><span class="topo-arrow" aria-hidden="true">↓</span><span class="topo-lbl">reads collateral from nCino REST</span></div>
+              <div class="topo-node card-2 p-4">
+                <div class="topo-name mono">kb-collateral-domain</div>
+                <div class="topo-role">CES · Collateral Processors, publishes collateral.v1.event · target master of collateral</div>
+              </div>
+              <div class="hair-t mt-4 pt-3">
+                <div class="eyebrow mb-2">Around the spine</div>
+                <p class="secnote">Ultracs, retiring Oct 2026 · Argos, the AF backend · KAFL Salesforce · Confluent Kafka · AWS RDS · CDP · Docman and Docushare · FICO Blaze Advisor · PPSR and LINZ to come.</p>
+              </div>
+            </div>
+          </div>
+          <div class="topo-right">
+            <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+              <div class="shrink-0 card-title-row"><span class="eyebrow">Kafka topics bridging the repos</span><span class="prov" data-src="exp">experimental</span></div>
+              <div class="panel-scroll grow pr-2">
+                <div class="krow"><span class="mono">lending.ncino.product_package_sync.v1.local</span><span>Product_Package_Sync_Outbound__e → PP Processor · built, GAP-T-012 open</span></div>
+                <div class="krow"><span class="mono">lending.ncino.account_sync_command.v1.local</span><span>Account Sync command event → Account Processor · built</span></div>
+                <div class="krow"><span class="mono">lending.ncino.document_offload_notification.v1.local</span><span>Document_Offloading__e → Document Offload Processor · built</span></div>
+                <div class="krow"><span class="mono">lending.product_proposition.v1.event</span><span>PP Processor outbox → Fraud, Document Generate downstream</span></div>
+                <div class="krow"><span class="mono">Risk_Rating__e bridge</span><span>Credit Risk processor · partial, topic name TBC</span></div>
+              </div>
+            </div>
+            <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+              <div class="shrink-0 card-title-row"><span class="eyebrow">Who owns what · today → target</span></div>
+              <div class="panel-scroll grow pr-2">
+                <div class="ownrow"><span>Loan, facility</span><span class="mono">nCino → nCino</span></div>
+                <div class="ownrow"><span>Product package</span><span class="mono">nCino → nCino, events out</span></div>
+                <div class="ownrow" data-hot="1"><span>Collateral</span><span class="mono">Ultracs + nCino → CES masters it</span></div>
+                <div class="ownrow"><span>Account, party</span><span class="mono">Core → Universal Account Service, post-TMV</span></div>
+                <div class="ownrow"><span>Credit risk</span><span class="mono">FICO Blaze → unchanged through FY28</span></div>
+                <div class="ownrow"><span>Documents</span><span class="mono">nCino → offloaded to EDMS, unchanged</span></div>
+                <div class="ownrow"><span>Pricing, DLA matrices</span><span class="mono">nCino CMT + CSV → unchanged</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ 06 FIT/GAP DIGEST -->
+    <section id="fitgap" data-nav-no="06" data-nav-label="Fit/gap digest" data-reg="dark"
+             class="surf secgrid surf-3 w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">06</span>
+          <span class="eyebrow">Fit/gap digest · the experimental repo itself</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">Designed</span></span> <span class="sec-w"><span style="--dly:80ms">well,</span></span> <span class="sec-w"><span style="--dly:160ms">built</span></span> <span class="sec-w"><span style="--dly:240ms">halfway.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          The same treatment the main document gives the nCino repo, applied to the intelligence layer: four registers, each read against the repo's own target-state architecture.</p>
+      </div>
+      <div class="sec-body">
+        <div class="fg-grid">
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">AI delivery infrastructure</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="fgrow"><span>Brain, source of truth · schemas, CI validation, stable IDs, PR-gated writes</span><span class="fgv" data-v="strong">Built · Strong</span></div>
+              <div class="fgrow"><span>Confluence ingest · scheduled poll to PR, 15k documents, reverse index</span><span class="fgv" data-v="strong">Built · Strong</span></div>
+              <div class="fgrow"><span>Publish-back to Confluence · gaps never reach the BAs who resolve them</span><span class="fgv" data-v="gap">Designed · Gap</span></div>
+              <div class="fgrow"><span>Gap detection · CES register rigorous, programme register mostly stubs, no autonomy</span><span class="fgv" data-v="mid">Partial</span></div>
+              <div class="fgrow"><span>Feature → spec agent, SpecKit · every spec still hand-authored</span><span class="fgv" data-v="gap">Gap · #1 for Phase 2</span></div>
+              <div class="fgrow"><span>MCP domain-repo ingest · knowledge static, drifts from the code</span><span class="fgv" data-v="gap">Gap · Phase 2 foundation</span></div>
+              <div class="fgrow"><span>Memory system · 13 active files; Cognee graph memory is target only</span><span class="fgv" data-v="mid">Built · Partial</span></div>
+            </div>
+          </div>
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">Specification coverage</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="fgrow"><span>Business Lending · 18 L2 specs, frontmatter discipline, ai_constraints, BL-S2-009 exemplary</span><span class="fgv" data-v="strong">Strong</span></div>
+              <div class="fgrow"><span>Home Lending · TS1 covered, thin beyond TS2 · forward risk as HL expands FY27</span><span class="fgv" data-v="mid">Partial</span></div>
+              <div class="fgrow"><span>Common Capabilities · one L2 spec; collateral discovery rich but outside SpecKit format</span><span class="fgv" data-v="gap">Thin</span></div>
+              <div class="fgrow"><span>FICO Blaze Advisor architecture file · exists, nearly empty</span><span class="fgv" data-v="gap">Empty stub</span></div>
+              <div class="hair-t mt-3 pt-3">
+                <div class="eyebrow mb-2">nCino knowledge base</div>
+                <div class="fgrow"><span>11-file nCino series · OOTB primer, implementation overview with five evidence-cited E2E journeys, data model, automation, integrations, constraints</span><span class="fgv" data-v="strong">Strong</span></div>
+                <div class="fgrow"><span>Apply processor docs · PP Processor outstanding, six others thinner</span><span class="fgv" data-v="mid">Partial</span></div>
+                <div class="fgrow"><span>Drift risk · docs deleted from the nCino repo, mirror updated by hand</span><span class="fgv" data-v="gap">Live risk</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">Programme registers</span><span class="prov" data-src="exp">experimental</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="fgrow"><span>CES gap register · 57 technical + 14 business gaps, owners, priorities, blocking flags</span><span class="fgv" data-v="strong">Best in programme</span></div>
+              <div class="fgrow"><span>Decision register · linkage pattern proven by D001 → BL-S2-009; content sparse</span><span class="fgv" data-v="mid">Partial</span></div>
+              <div class="fgrow"><span>Variation, workaround, change registers · structure right, content empty stubs</span><span class="fgv" data-v="gap">Empty stubs</span></div>
+              <div class="hair-t mt-3 pt-3">
+                <div class="eyebrow mb-2">Critical open gaps touching nCino</div>
+                <div class="fgrow fgrow-id"><span class="mono">GAP-T-018 / T-054</span><span class="fgv" data-v="gap">Collateral REST API not implemented; nCino sync depends on it</span></div>
+                <div class="fgrow fgrow-id"><span class="mono">GAP-T-048</span><span class="fgv" data-v="gap">Two-schema problem · 27 EDM tables, nothing writes to them</span></div>
+                <div class="fgrow fgrow-id"><span class="mono">GAP-T-012</span><span class="fgv" data-v="gap">PP Sync payload nCino-shaped, not EDM · deliverable 7</span></div>
+                <div class="fgrow fgrow-id"><span class="mono">GAP-T-046</span><span class="fgv" data-v="gap">Collateral master undecided · flips connection C4</span></div>
+                <div class="fgrow fgrow-id"><span class="mono">GAP-T-017</span><span class="fgv" data-v="gap">JWT auth designed, no code · nCino → CES calls</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sec-foot">
+        <p class="secnote">Read the pattern: everything "Built · Strong" is plumbing and governance; everything "Gap" is the agent reasoning layer. The repo is ahead of most programmes on design and behind its own ambition on build. That is not a criticism, it is the Phase 2 shopping list.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================ 07 PHASE 2 (LIGHT TURN) -->
+    <section id="phase2" data-nav-no="07" data-nav-label="Phase 2" data-reg="light"
+             class="surf secgrid surf-light w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">07</span>
+          <span class="eyebrow">Phase 2 · FY27 and later</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">Build</span></span> <span class="sec-w"><span style="--dly:80ms">what</span></span> <span class="sec-w"><span style="--dly:160ms">is</span></span> <span class="sec-w"><span style="--dly:240ms">designed.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          The trigger is documented in the programme's own facts: nCino sub-stream utilisation reaches 338 percent in FY28. Phase 2 is the AI multiplier that makes TS4 to TS6 deliverable, and every component below is already designed in the experimental repo.</p>
+      </div>
+      <div class="sec-body">
+        <div class="p2-grid">
+          <div class="p2-seq panel-scroll pr-2">
+            <div class="card p2-card p-4">
+              <div class="p2-top"><span class="p2-n num">2.1</span><span class="p2-lane">Foundation</span><span class="p2-t">MCP server · live nCino code reading</span></div>
+              <p class="p2-d">Bedrock agents read kb-lending-nCino directly instead of a hand-copied snapshot. Kills the drift risk on connection C5, grounds impact analysis in the real code, and answers "what does the current PP Sync payload actually look like" from source. Start in TS2, FY27.</p>
+            </div>
+            <div class="card p2-card p-4">
+              <div class="p2-top"><span class="p2-n num">2.2</span><span class="p2-lane">Agents</span><span class="p2-t">Feature → spec agent · SpecKit generator</span></div>
+              <p class="p2-d">The highest-value component. Takes a Borrow feature plus its L1 spec, decisions and code context, and drafts the L2 implementation spec as a PR for BA review. Manual authoring takes 2 to 3 days per spec; the agent draft takes minutes and review takes hours.</p>
+            </div>
+            <div class="card p2-card p-4">
+              <div class="p2-top"><span class="p2-n num">2.3</span><span class="p2-lane">Delivery</span><span class="p2-t">nCino AI delivery agent</span></div>
+              <p class="p2-d">Spec-driven impact analysis, MasterFlow and Subflow scaffolding to the house pattern, InvocableMethod and test-class shells, validation rules drafted from acceptance criteria. The salesforce-apex and salesforce-flow agent definitions already sit in the experimental repo; this makes them operational with live grounding.</p>
+            </div>
+            <div class="card p2-card p-4">
+              <div class="p2-top"><span class="p2-n num">2.4</span><span class="p2-lane">QA</span><span class="p2-t">QA agent from spec acceptance criteria</span></div>
+              <p class="p2-d">Reads a spec's acceptance evidence, generates SpecFlow feature files, runs them in the existing C# and Kafka E2E framework in the nCino repo, and reports pass or fail against the spec before sign-off.</p>
+            </div>
+            <div class="card p2-card p-4">
+              <div class="p2-top"><span class="p2-n num">2.5</span><span class="p2-lane">Process</span><span class="p2-t">Elsa workflow orchestration</span></div>
+              <p class="p2-d">GitHub Actions conducts today's single pipeline. When three or more interdependent agent workflows need durable state, human-approval gates and SLA timers, Elsa (.NET, already in Kiwibank's stack) becomes the conductor. Not before.</p>
+            </div>
+          </div>
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">What Phase 2 has to move</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="mrow"><span>Spec authoring, per L2 spec</span><span class="mono">2 to 3 days → under 4 hours</span></div>
+              <div class="mrow"><span>Impact analysis, per feature</span><span class="mono">1 to 2 days → under 2 hours</span></div>
+              <div class="mrow"><span>Squad capacity multiplier</span><span class="mono">1x → 1.5x to 2x</span></div>
+              <div class="mrow"><span>Knowledge drift between repos</span><span class="mono">unchecked → near zero via MCP</span></div>
+              <div class="mrow"><span>E2E coverage for new features</span><span class="mono">sparse → generated from acceptance criteria</span></div>
+              <div class="mrow"><span>Workaround register fill rate</span><span class="mono">zero entries → every deviating PR registered</span></div>
+              <div class="hair-t mt-3 pt-3">
+                <div class="eyebrow mb-2">The capacity arithmetic</div>
+                <p class="p2-math">At 1.5x throughput, 338 percent utilisation becomes roughly 225. At 2x it becomes roughly 169, inside what scheduling can absorb.
+                This is the business case in three sentences, and it only works if 2.1 and 2.2 start in FY27, not FY28.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sec-foot">
+        <p class="secnote">What Phase 2 is not: AI replacing the nCino team. Managed package constraints and Kiwibank-specific judgement stay human. Phase 2 moves the high-volume, lower-judgement work, specs, impact analysis, boilerplate and test scaffolding, off the squads' desks.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================ 08 VERDICT (WARM) -->
+    <section id="verdict" data-nav-no="08" data-nav-label="Verdict" data-reg="warm"
+             class="surf secgrid surf-warm w-full scroll-mt-[52px] px-[var(--rail)]">
+      <div class="sec-head">
+        <div class="sec-eyebrow flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="eyebrow num" style="color:var(--accent-lav)">08</span>
+          <span class="eyebrow">Summary and recommendations</span>
+        </div>
+        <span class="sec-rule mt-[clamp(8px,1.1vh,14px)]" aria-hidden="true"></span>
+        <h2 class="sec-lead mt-[clamp(10px,1.5vh,20px)] max-w-[18ch]"><span class="sec-w"><span style="--dly:0ms">The</span></span> <span class="sec-w"><span style="--dly:80ms">brain</span></span> <span class="sec-w"><span style="--dly:160ms">and</span></span> <span class="sec-w"><span style="--dly:240ms">the</span></span> <span class="sec-w"><span style="--dly:320ms">hands.</span></span></h2>
+        <p class="sec-kick mt-[clamp(9px,1.3vh,17px)] max-w-[74ch] text-[clamp(15px,1.15vw,18px)] leading-[1.5]" style="color:var(--ink-2)">
+          The experimental repo knows what to build and why. The nCino repo builds it. Today the connection between them is manual and fragile; Phase 1 hardens the hands, Phase 2 automates the connection.</p>
+      </div>
+      <div class="sec-body">
+        <div class="vd-grid">
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">Top five actions across both repos</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="actrow"><span class="act-n num">1</span><span class="act-t">Resolve the PP Sync schema contract, GAP-T-012</span><span class="act-m">Both repos · critical · the integration is live and the clock is running</span></div>
+              <div class="actrow"><span class="act-n num">2</span><span class="act-t">Define the cross-repo documentation protocol</span><span class="act-m">Both repos · high · the nCino docs now live only in experimental, drift is silent</span></div>
+              <div class="actrow"><span class="act-n num">3</span><span class="act-t">Backfill the variation and workaround registers</span><span class="act-m">Experimental · high · four known nCino deviations are undocumented today</span></div>
+              <div class="actrow"><span class="act-n num">4</span><span class="act-t">Start Phase 2.1, the MCP server</span><span class="act-m">New build · FY27 · the foundation everything else in Phase 2 stands on</span></div>
+              <div class="actrow"><span class="act-n num">5</span><span class="act-t">Build Loop 1, gap to Confluence publish-back</span><span class="act-m">Experimental · medium · detected gaps must reach the BAs who resolve them</span></div>
+              <div class="hair-t mt-3 pt-3">
+                <div class="eyebrow mb-2">Register immediately, known deviations</div>
+                <p class="secnote">INT_ConnectionTrigger outside the nFORCE pattern · account-sync v1 and v2 coexisting · System.debug left in a production trigger handler · 223 CMT records under whole-table deploy risk. All four confirmed in the nCino evidence base.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card flex min-h-0 flex-col p-4 sm:p-5">
+            <div class="shrink-0 card-title-row"><span class="eyebrow">Worth preserving as-is</span></div>
+            <div class="panel-scroll grow pr-2">
+              <div class="keeprow"><span class="keep-t">BL spec quality</span><span>BL-S2-009 and peers set the standard: frontmatter, ai_constraints, acceptance evidence, sequence diagrams</span></div>
+              <div class="keeprow"><span class="keep-t">nCino knowledge base</span><span>The implementation overview with five evidence-cited E2E journeys is what good static grounding looks like before MCP</span></div>
+              <div class="keeprow"><span class="keep-t">PP Processor doc</span><span>Complete sequence diagrams, class lists, error flows · the bar for every other processor doc</span></div>
+              <div class="keeprow"><span class="keep-t">Brain CI</span><span>Frontmatter validation on every PR is the right governance and holds quality at scale</span></div>
+              <div class="keeprow"><span class="keep-t">CES gap register</span><span>57 + 14 gaps with owners, priority and blocking flags · the best register in the programme</span></div>
+              <div class="keeprow"><span class="keep-t">Event architecture</span><span>PP Sync, Document Offload, Account Sync over Kafka, tested in C# · the right integration pattern</span></div>
+              <div class="hair-t mt-3 pt-3">
+                <div class="eyebrow mb-2">Provenance of this document</div>
+                <p class="secnote"><span class="prov" data-src="x2">verified ×2</span> confirmed in both the experimental analysis and the nCino evidence base behind the main assessment · <span class="prov" data-src="exp">experimental</span> single-sourced from kb-lending-experimental @ 85e64456 · <span class="prov" data-src="fix">corrected</span> the experimental figure was revised against nCino evidence. The 116 MasterFlows → 137 Subflows totals remain experimental-only pending a recount.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sec-foot">
+        <p class="secnote">For Accenture AI in Delivery: the experimental repo is Kiwibank's most sophisticated thinking about AI-assisted delivery, and it is correctly designed. The opportunity is not to redesign it. It is to build what is currently designed and not built, starting with MCP and the SpecKit agent, because those two close the largest gaps: knowledge drift and manual spec authoring.</p>
+      </div>
+    </section>
+
+    <div class="doc-foot surf surf-warm">
+      <div class="doc-foot-in">
+        <div class="doc-foot-prov">
+          <span>Borrow Programme supporting analysis · kb-lending-experimental @ 85e64456 · read 6 Aug 2026</span>
+          <span>Cross-checked against the kb-lending-nCino evidence base @ 55fc20fd · Accenture AI in Delivery · Fabian Goetzens · Noland Smith</span>
+        </div>
+        <a class="doc-foot-top" href="../">Main assessment <span aria-hidden="true">↗</span></a>
+        <a class="doc-foot-top" href="#top"><span aria-hidden="true">↑</span> Back to top</a>
+      </div>
+    </div>
+  </body>
+</html>
